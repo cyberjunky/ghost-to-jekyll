@@ -112,7 +112,7 @@ tags:
   - home-assistant
   - knx
 category: home-assistant        # shown as the badge on the card
-author: Ron
+author: cyberjunky
 excerpt: "One or two sentence summary shown in the post card."
 feature_image: /assets/images/your-image.jpg   # optional, shown at top of post
 ---
